@@ -13,7 +13,8 @@ Affronte tes amis en ligne, que vous soyez sur Windows ou sur Mac.
 &nbsp;
 <a href="https://github.com/Aps-revise/DuelSpirit-Jeu/releases/download/launcher/Inkblade-Launcher-Mac.dmg"><img src="images/bouton-mac.png" alt="Télécharger pour Mac" width="300"></a>
 
-Le launcher installe le jeu et propose chaque mise à jour. Une clé d’accès est demandée à l’ouverture.
+Le launcher installe le jeu et propose chaque mise à jour.<br>
+Il te faut une clé pour jouer : **[obtiens-en une gratuitement](https://work.ink/3h2X/inkblade-cl-gratuite-2h)**.
 
 </div>
 
@@ -87,16 +88,32 @@ Windows et Mac jouent ensemble. Les deux joueurs doivent avoir la même version.
 
 Les touches des techniques et du crochet se changent dans **Paramètres**.
 
+## Obtenir une clé gratuite
+
+Une clé gratuite te donne **2 heures de jeu**. Tu peux en reprendre une autant de fois que tu veux.
+
+1. Installe le launcher et ouvre-le (voir [Installer](#installer)).
+2. Clique sur **Obtenir une clé gratuite de 2 h**, ou passe par **[la page des clés](https://work.ink/3h2X/inkblade-cl-gratuite-2h)**.
+3. Passe les étapes de pub jusqu’au bout, puis **copie la clé** affichée.
+4. Colle-la dans le launcher et clique sur **Valider**.
+
+**Bon à savoir**
+
+- Les 2 heures démarrent quand tu valides la clé, et continuent même si tu fermes le jeu.
+- Une clé marche une seule fois, sur un seul ordinateur. Ne la partage pas avant de l’avoir utilisée.
+- Ces pubs rapportent de l’argent au créateur du jeu, pour payer sa sortie sur Steam.
+- Certaines pubs peuvent proposer d’installer le logiciel d’un partenaire. **Inkblade n’en a pas besoin pour fonctionner** : lis bien ce qu’on te propose, et demande à un parent si tu es mineur.
+
 ## Installer
 
-**Windows** : ouvre `Inkblade-Launcher.exe`, entre ta clé, puis clique sur **Télécharger**.
+**Windows** : ouvre `Inkblade-Launcher.exe`, entre [ta clé](#obtenir-une-clé-gratuite), puis clique sur **Télécharger**.
 
 **Mac** (macOS 13 ou plus récent, Apple Silicon et Intel) :
 
 1. Ouvre `Inkblade-Launcher-Mac.dmg` et glisse **Inkblade Launcher** dans **Applications**.
 2. Ouvre-le une première fois. macOS le bloque, car il n’est pas validé par Apple.
 3. Va dans **Réglages Système > Confidentialité et sécurité** et clique sur **Ouvrir quand même**.
-4. Entre ta clé, puis clique sur **Télécharger**.
+4. Entre [ta clé](#obtenir-une-clé-gratuite), puis clique sur **Télécharger**.
 
 > Le jeu contient des flashs lumineux et des effets rapides.
 
